@@ -17,3 +17,8 @@ int soustraction(int a, int b)
 	
 	return resultat;
 }
+
+int NombrePremier (int a , int b)
+{
+	
+}
